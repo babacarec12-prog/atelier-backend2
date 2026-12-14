@@ -1,0 +1,10 @@
+COMPTES DE TEST - EduSecure (http://127.0.0.1:8020/login)
+
+Mot de passe de tous les comptes : Uahb@2026
+
+Administrateur    : admin@uahb.sn
+Scolarite         : scolarite@uahb.sn
+Chef de filiere   : chef.gl@uahb.sn
+Enseignant        : enseignant@uahb.sn
+
+Changez les mots de passe dans Parametres avant une vraie utilisation.
